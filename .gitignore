@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local databases & generated raw data (optional to keep untracked or regenerate via src/etl.py)
+# Uncomment below if you prefer not to commit binary SQLite files
+# data/*.db
+# data/*.csv
