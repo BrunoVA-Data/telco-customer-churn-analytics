@@ -1,4 +1,11 @@
 # Telco Customer Churn Analysis — End-to-End Data Analytics Portfolio
+URL: https://telco-customer-churn-analytics-mmedcyvxp87vatr6hkbkwy.streamlit.app/
+
+<img width="1914" height="806" alt="Captura de pantalla 2026-12-13 a la(s) 10 29 58 pm" src="https://github.com/user-attachments/assets/34ae0557-45c7-4cc0-b063-fdf80e4c3d1f" style="width: 75%;"/>
+<img width="1915" height="785" alt="Captura de pantalla 2026-12-13 a la(s) 10 30 22 pm" src="https://github.com/user-attachments/assets/83427f3b-d291-4816-81c8-8f10eba66231" style="width: 75%;"/>
+<img width="1913" height="721" alt="Captura de pantalla 2026-12-13 a la(s) 10 30 53 pm" src="https://github.com/user-attachments/assets/61acc1cd-28b9-46e8-8497-f8af682f6fbc" style="width: 75%;"/>
+
+---
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Analytical%20DB-003B57?logo=sqlite&logoColor=white)
